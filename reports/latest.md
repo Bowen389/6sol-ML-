@@ -1,8 +1,8 @@
 # 裸K每日候选观察
 
-- 运行日期（日本时间）：2026-12-03
-- 最新K线日期：2026-12-03（距今 0 天）
-- 有效饰品：1571；候选：21
+- 运行日期（日本时间）：2026-12-04
+- 最新K线日期：2026-12-04（距今 0 天）
+- 有效饰品：1571；候选：37
 - 状态：**数据日期在允许范围内；仅供观察，非买入建议**
 
 ## 策略口径
@@ -16,24 +16,40 @@
 
 | 饰品 | 品类 | 命中策略 | 7天模型分位分 | 7日涨跌 | 30日涨跌 |
 |---|---|---:|---:|---:|---:|
-| SG 553 \| Night Camo (Factory New) | gun_FN | 2 | 97.5 | -15.4% | -38.9% |
-| Sawed-Off \| Runoff (Factory New) | gun_FN | 2 | 97.5 | -15.4% | -21.4% |
-| FAMAS \| Palm (Factory New) | gun_FN | 2 | 96.9 | -15.4% | -21.4% |
-| P2000 \| Granite Marbleized (Factory New) | gun_FN | 3 | 96.2 | -3.6% | 16.6% |
-| SCAR-20 \| Enforcer (Factory New) | gun_FN | 3 | 96.2 | 51.2% | 253.3% |
-| G3SG1 \| Dream Glade (Factory New) | gun_FN | 3 | 91.1 | 14.3% | 26.6% |
-| MAC-10 \| Poplar Thicket (Factory New) | gun_FN | 3 | 91.1 | 6.5% | 1.4% |
-| PP-Bizon \| Traitor (Factory New) | gun_FN | 3 | 91.1 | 2.8% | 5.8% |
-| P90 \| Sand Spray (Factory New) | gun_FN | 3 | 89.6 | 24.2% | 34.8% |
-| SSG 08 \| Detour (Factory New) | gun_FN | 3 | 88.6 | 44.5% | 29.0% |
-| Galil AR \| VariCamo (Factory New) | gun_FN | 2 | 88.2 | -17.5% | -34.0% |
-| AK-47 \| Consequence of the Jinn (Factory New) | gun_FN | 3 | 43.7 | 5.6% | 3.0% |
-| AK-47 \| Hydroponic (Factory New) | gun_FN | 3 | 43.7 | 21.6% | 14.4% |
-| M4A1-S \| Electrum (Factory New) | gun_FN | 3 | 43.7 | 2.4% | 0.3% |
-| M4A4 \| Daybreak (Factory New) | gun_FN | 3 | 43.7 | 17.2% | 45.1% |
-| P90 \| Blind Spot (Factory New) | gun_FN | 3 | 43.7 | 15.2% | 7.8% |
-| P90 \| Desert Warfare (Factory New) | gun_FN | 3 | 43.7 | 0.1% | 7.0% |
-| Tec-9 \| Perimeter (Factory New) | gun_FN | 3 | 43.7 | 15.9% | 9.8% |
-| XM1014 \| Hieroglyph (Factory New) | gun_FN | 3 | 43.7 | 13.6% | 23.8% |
-| P250 \| Forest Night (Factory New) | gun_FN | 3 | 0.9 | 37.6% | 63.0% |
-| SG 553 \| Atlas (Factory New) | gun_FN | 3 | 0.2 | 26.8% | 12.8% |
+| PP-Bizon \| Thermal Currents (Factory New) | gun_FN | 1 | 99.7 | 9.1% | 0.0% |
+| USP-S \| Flashback (Factory New) | gun_FN | 2 | 99.4 | -34.3% | 37.5% |
+| SG 553 \| Night Camo (Factory New) | gun_FN | 2 | 97.9 | -26.7% | -31.2% |
+| Galil AR \| Signal (Factory New) | gun_FN | 2 | 97.1 | -16.8% | 55.3% |
+| Dual Berettas \| Heist (Factory New) | gun_FN | 3 | 96.5 | 34.1% | 268.5% |
+| AK-47 \| Phantom Disruptor (Factory New) | gun_FN | 2 | 95.5 | -19.4% | 13.2% |
+| Glock-18 \| Water Elemental (Factory New) | gun_FN | 3 | 93.1 | 1.2% | 87.2% |
+| Galil AR \| Blue Titanium (Factory New) | gun_FN | 2 | 92.5 | -28.1% | -29.8% |
+| Glock-18 \| Off World (Factory New) | gun_FN | 2 | 91.9 | -16.0% | -6.7% |
+| Glock-18 \| Sacrifice (Factory New) | gun_FN | 2 | 91.9 | -20.9% | -2.5% |
+| AK-47 \| Consequence of the Jinn (Factory New) | gun_FN | 3 | 90.3 | 11.4% | 6.5% |
+| AK-47 \| Hydroponic (Factory New) | gun_FN | 3 | 90.3 | 19.7% | 24.1% |
+| Galil AR \| Sage Spray (Factory New) | gun_FN | 3 | 90.3 | 14.0% | 20.1% |
+| Glock-18 \| Royal Legion (Factory New) | gun_FN | 3 | 90.3 | 3.4% | 19.7% |
+| M4A4 \| Poseidon (Factory New) | gun_FN | 3 | 90.3 | 5.2% | 8.9% |
+| M4A4 \| The Coalition (Factory New) | gun_FN | 3 | 90.3 | 22.0% | 47.6% |
+| P250 \| Forest Night (Factory New) | gun_FN | 3 | 90.3 | 41.6% | 47.0% |
+| P250 \| Mint Kimono (Factory New) | gun_FN | 3 | 90.3 | 26.4% | 33.9% |
+| Tec-9 \| Bamboo Forest (Factory New) | gun_FN | 3 | 90.3 | 40.3% | 62.3% |
+| Tec-9 \| Cracked Opal (Factory New) | gun_FN | 3 | 90.3 | 28.6% | 60.5% |
+| Tec-9 \| Safety Net (Factory New) | gun_FN | 3 | 90.3 | 9.4% | 161.0% |
+| MP7 \| Scorched (Factory New) | gun_FN | 2 | 85.9 | -20.5% | -21.7% |
+| AK-47 \| Steel Delta (Factory New) | gun_FN | 2 | 43.1 | -20.7% | 0.4% |
+| AK-47 \| X-Ray (Factory New) | gun_FN | 3 | 43.1 | 7.6% | 13.9% |
+| Desert Eagle \| Heat Treated (Factory New) | gun_FN | 2 | 43.1 | -16.5% | 7.4% |
+| FAMAS \| Decommissioned (Factory New) | gun_FN | 2 | 43.1 | -16.3% | -14.2% |
+| Five-SeveN \| Fairy Tale (Factory New) | gun_FN | 3 | 43.1 | 1.0% | 4.4% |
+| Glock-18 \| Wraiths (Factory New) | gun_FN | 2 | 43.1 | -21.0% | 14.3% |
+| M4A1-S \| Control Panel (Factory New) | gun_FN | 3 | 43.1 | 3.3% | 9.5% |
+| MAG-7 \| Monster Call (Factory New) | gun_FN | 3 | 43.1 | 8.1% | 5.8% |
+| MP9 \| Latte Rush (Factory New) | gun_FN | 2 | 43.1 | -15.9% | -12.3% |
+| P90 \| Wave Breaker (Factory New) | gun_FN | 3 | 43.1 | 10.4% | 12.0% |
+| SSG 08 \| Memorial (Factory New) | gun_FN | 3 | 43.1 | 14.3% | 12.6% |
+| Sawed-Off \| Origami (Factory New) | gun_FN | 3 | 43.1 | 8.9% | 10.0% |
+| XM1014 \| Blue Steel (Factory New) | gun_FN | 3 | 43.1 | 13.3% | 4.5% |
+| MAC-10 \| Snow Splash (Factory New) | gun_FN | 3 | 0.5 | 17.5% | 1.4% |
+| P2000 \| Space Race (Factory New) | gun_FN | 3 | 0.1 | 19.7% | 26.1% |
