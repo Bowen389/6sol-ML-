@@ -1,7 +1,7 @@
 # 裸K每日候选观察
 
-- 运行日期（日本时间）：2026-12-15
-- 最新K线日期：2026-12-15（距今 0 天）
+- 运行日期（日本时间）：2026-12-16
+- 最新K线日期：2026-12-16（距今 0 天）
 - 有效饰品：1571；候选：12
 - 状态：**数据日期在允许范围内；仅供观察，非买入建议**
 
@@ -16,15 +16,15 @@
 
 | 饰品 | 品类 | 命中策略 | 7天模型分位分 | 7日涨跌 | 30日涨跌 |
 |---|---|---:|---:|---:|---:|
-| SSG 08 \| Sans Comic (Factory New) | gun_FN | 1、3 | 99.9 | 57.1% | 22.2% |
-| Tec-9 \| Raw Ceramic (Factory New) | gun_FN | 1 | 99.7 | 16.7% | -17.6% |
-| Five-SeveN \| Hybrid (Factory New) | gun_FN | 3 | 94.2 | 26.2% | 27.9% |
-| AUG \| Radiation Hazard (Factory New) | gun_FN | 3 | 84.5 | 32.0% | 20.8% |
-| MAC-10 \| Ensnared (Factory New) | gun_FN | 3 | 84.5 | 4.3% | 13.3% |
-| R8 Revolver \| Grip (Factory New) | gun_FN | 3 | 84.5 | 32.5% | 24.1% |
-| XM1014 \| Black Site (Factory New) | gun_FN | 3 | 84.5 | 9.9% | 13.6% |
-| Five-SeveN \| Candy Apple (Factory New) | gun_FN | 3 | 37.7 | 6.8% | 17.8% |
-| Galil AR \| Rocket Pop (Factory New) | gun_FN | 3 | 37.7 | 0.4% | 4.0% |
-| M4A1-S \| Control Panel (Factory New) | gun_FN | 3 | 37.7 | 11.4% | 27.5% |
-| MP7 \| Coral Paisley (Factory New) | gun_FN | 3 | 37.7 | 7.8% | 8.8% |
-| Sawed-Off \| Crimson Batik (Factory New) | gun_FN | 3 | 0.8 | 100.0% | 9.1% |
+| MP9 \| Pine (Factory New) | gun_FN | 2 | 99.5 | -20.0% | -20.0% |
+| Galil AR \| Akoben (Factory New) | gun_FN | 3 | 94.4 | 12.5% | 15.8% |
+| P90 \| Sand Spray (Factory New) | gun_FN | 3 | 94.4 | 12.4% | 43.4% |
+| AUG \| Arctic Wolf (Factory New) | gun_FN | 3 | 86.3 | 10.5% | 27.5% |
+| MAC-10 \| Heat (Factory New) | gun_FN | 3 | 86.3 | 8.9% | 4.0% |
+| MAC-10 \| Monkeyflage (Factory New) | gun_FN | 3 | 86.3 | 14.8% | 12.8% |
+| PP-Bizon \| Fuel Rod (Factory New) | gun_FN | 3 | 86.3 | 41.1% | 198.5% |
+| SG 553 \| Damascus Steel (Factory New) | gun_FN | 3 | 86.3 | 8.3% | 0.9% |
+| SG 553 \| Darkwing (Factory New) | gun_FN | 3 | 86.3 | 43.2% | 136.5% |
+| UMP-45 \| Crime Scene (Factory New) | gun_FN | 3 | 86.3 | 6.8% | 2.6% |
+| ★ Sport Gloves \| Violet Beadwork (Field-Tested) | gloves_MW_FT | 3 | 86.3 | 5.6% | 5.6% |
+| G3SG1 \| Red Jasper (Factory New) | gun_FN | 3 | 0.7 | 100.0% | 55.6% |
