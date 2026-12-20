@@ -1,8 +1,8 @@
 # 裸K每日候选观察
 
-- 运行日期（日本时间）：2026-12-19
-- 最新K线日期：2026-12-19（距今 0 天）
-- 有效饰品：1571；候选：324
+- 运行日期（日本时间）：2026-12-20
+- 最新K线日期：2026-12-20（距今 0 天）
+- 有效饰品：1571；候选：238
 - 状态：**数据日期在允许范围内；仅供观察，非买入建议**
 
 ## 策略口径
@@ -16,55 +16,55 @@
 
 | 饰品 | 品类 | 命中策略 | 7天模型分位分 | 7日涨跌 | 30日涨跌 |
 |---|---|---:|---:|---:|---:|
-| MAC-10 \| Disco Tech (Factory New) | gun_FN | 1 | 100.0 | 10.7% | -13.7% |
-| CZ75-Auto \| Polymer (Factory New) | gun_FN | 2 | 99.4 | -37.5% | -47.6% |
-| MAC-10 \| Silver (Factory New) | gun_FN | 2 | 98.3 | -17.9% | -16.9% |
-| FAMAS \| Cyanospatter (Factory New) | gun_FN | 3 | 95.6 | 24.9% | 18.0% |
-| Five-SeveN \| Case Hardened (Factory New) | gun_FN | 3 | 95.6 | 11.6% | 51.7% |
-| Glock-18 \| Night (Factory New) | gun_FN | 3 | 95.6 | 23.6% | 16.1% |
-| Glock-18 \| Water Elemental (Factory New) | gun_FN | 3 | 95.6 | 10.3% | 37.5% |
-| M4A4 \| The Battlestar (Factory New) | gun_FN | 3 | 95.6 | 3.3% | 48.3% |
-| MAC-10 \| Rangeen (Factory New) | gun_FN | 3 | 95.6 | 45.1% | 149.5% |
-| MP9 \| Rose Iron (Factory New) | gun_FN | 3 | 95.6 | 12.0% | 47.6% |
-| R8 Revolver \| Banana Cannon (Factory New) | gun_FN | 3 | 95.6 | 0.8% | 15.5% |
-| Tec-9 \| Cracked Opal (Factory New) | gun_FN | 3 | 95.6 | 1.5% | 80.5% |
-| XM1014 \| Bone Machine (Factory New) | gun_FN | 3 | 95.6 | 19.6% | 11.2% |
-| P2000 \| Imperial (Factory New) | gun_FN | 2 | 92.7 | -26.5% | -15.4% |
-| Five-SeveN \| Berries And Cherries (Factory New) | gun_FN | 3 | 92.3 | 27.0% | 58.7% |
-| M4A4 \| Bullet Rain (Factory New) | gun_FN | 3 | 92.3 | 10.8% | 51.6% |
-| MAC-10 \| Allure (Factory New) | gun_FN | 3 | 91.9 | 12.7% | 30.2% |
-| M4A4 \| Cyber Security (Factory New) | gun_FN | 3 | 91.7 | 33.9% | 68.7% |
-| AK-47 \| Bloodsport (Factory New) | gun_FN | 3 | 84.0 | 3.8% | 9.3% |
-| AK-47 \| Breakthrough (Factory New) | gun_FN | 3 | 84.0 | 22.6% | 9.5% |
-| AK-47 \| Crane Flight (Factory New) | gun_FN | 3 | 84.0 | 5.2% | 4.3% |
-| AK-47 \| Nightwish (Factory New) | gun_FN | 3 | 84.0 | 14.0% | 12.4% |
-| AK-47 \| Nouveau Rouge (Factory New) | gun_FN | 3 | 84.0 | 50.3% | 53.6% |
-| AK-47 \| The Oligarch (Factory New) | gun_FN | 3 | 84.0 | 20.5% | 26.4% |
-| AK-47 \| Vulcan (Factory New) | gun_FN | 3 | 84.0 | 3.1% | 11.4% |
-| AUG \| Navy Murano (Factory New) | gun_FN | 3 | 84.0 | 8.4% | 110.9% |
-| AUG \| Radiation Hazard (Factory New) | gun_FN | 3 | 84.0 | 30.2% | 20.6% |
-| AUG \| Ricochet (Factory New) | gun_FN | 3 | 84.0 | 17.9% | 6.4% |
-| AUG \| Wings (Factory New) | gun_FN | 3 | 84.0 | 17.2% | 7.2% |
-| AWP \| Electric Hive (Factory New) | gun_FN | 3 | 84.0 | 7.5% | 18.7% |
-| AWP \| Exothermic (Factory New) | gun_FN | 3 | 84.0 | 8.3% | 5.5% |
-| AWP \| Graphite (Factory New) | gun_FN | 3 | 84.0 | 13.5% | 16.2% |
-| AWP \| Ice Coaled (Factory New) | gun_FN | 3 | 84.0 | 13.3% | 5.3% |
-| AWP \| Lightning Strike (Factory New) | gun_FN | 3 | 84.0 | 5.0% | 5.3% |
-| AWP \| Neo-Noir (Factory New) | gun_FN | 3 | 84.0 | 7.2% | 5.3% |
-| AWP \| Queen's Gambit (Factory New) | gun_FN | 3 | 84.0 | 19.1% | 27.8% |
-| AWP \| The End (Factory New) | gun_FN | 3 | 84.0 | 68.6% | 61.3% |
-| CZ75-Auto \| Tigris (Factory New) | gun_FN | 3 | 84.0 | 3.8% | 19.0% |
-| Desert Eagle \| Crimson Web (Factory New) | gun_FN | 3 | 84.0 | 8.4% | 12.3% |
-| Desert Eagle \| Hypnotic (Factory New) | gun_FN | 3 | 84.0 | 13.3% | 18.3% |
-| Desert Eagle \| Mudder (Factory New) | gun_FN | 3 | 84.0 | 15.2% | 13.1% |
-| Desert Eagle \| Mulberry (Factory New) | gun_FN | 3 | 84.0 | 22.6% | 12.4% |
-| Desert Eagle \| Night (Factory New) | gun_FN | 3 | 84.0 | 14.8% | 21.8% |
-| Dragomir \| Sabre Footsoldier | agent | 3 | 84.0 | 6.2% | 2.9% |
-| Dual Berettas \| Hideout (Factory New) | gun_FN | 3 | 84.0 | 30.3% | 53.5% |
-| Five-SeveN \| Fraise Crane (Factory New) | gun_FN | 3 | 84.0 | 22.6% | 13.5% |
-| G3SG1 \| Hunter (Factory New) | gun_FN | 3 | 84.0 | 21.1% | 4.0% |
-| G3SG1 \| Jungle Dashed (Factory New) | gun_FN | 3 | 84.0 | 34.2% | 14.7% |
-| Galil AR \| Galigator (Factory New) | gun_FN | 3 | 84.0 | 7.3% | 5.3% |
-| Galil AR \| Sugar Rush (Factory New) | gun_FN | 3 | 84.0 | 6.0% | 46.2% |
+| AUG \| Sweeper (Factory New) | gun_FN | 1 | 99.7 | -42.3% | -28.6% |
+| MAC-10 \| Rangeen (Factory New) | gun_FN | 3 | 96.2 | 3.0% | 134.9% |
+| MP9 \| Dart (Factory New) | gun_FN | 3 | 96.2 | 20.3% | 93.1% |
+| P250 \| Undertow (Factory New) | gun_FN | 3 | 96.2 | 10.9% | 24.6% |
+| P90 \| Freight (Factory New) | gun_FN | 3 | 96.2 | 23.1% | 19.1% |
+| SCAR-20 \| Enforcer (Factory New) | gun_FN | 2 | 93.8 | -19.2% | -52.8% |
+| P2000 \| Panther Camo (Factory New) | gun_FN | 2 | 90.7 | -20.0% | -20.3% |
+| AK-47 \| Asiimov (Factory New) | gun_FN | 3 | 84.3 | 31.9% | 86.6% |
+| AUG \| Fleet Flock (Factory New) | gun_FN | 3 | 84.3 | 2.3% | 4.9% |
+| AUG \| Radiation Hazard (Factory New) | gun_FN | 3 | 84.3 | 17.4% | 19.0% |
+| AWP \| BOOM (Factory New) | gun_FN | 3 | 84.3 | 4.9% | 7.5% |
+| AWP \| Chromatic Aberration (Factory New) | gun_FN | 3 | 84.3 | 11.6% | 5.6% |
+| AWP \| Lightning Strike (Factory New) | gun_FN | 3 | 84.3 | 9.1% | 12.0% |
+| AWP \| Medusa (Factory New) | gun_FN | 3 | 84.3 | 3.0% | 11.1% |
+| B Squadron Officer \| SAS | agent | 3 | 84.3 | 3.5% | 6.5% |
+| Bloody Darryl The Strapped \| The Professionals | agent | 3 | 84.3 | 2.6% | 5.3% |
+| CZ75-Auto \| Honey Paisley (Factory New) | gun_FN | 3 | 84.3 | 75.0% | 40.0% |
+| Desert Eagle \| Crimson Web (Factory New) | gun_FN | 3 | 84.3 | 8.7% | 22.2% |
+| Desert Eagle \| Firebreathing (Factory New) | gun_FN | 3 | 84.3 | 7.9% | 8.2% |
+| Dual Berettas \| Hideout (Factory New) | gun_FN | 3 | 84.3 | 36.3% | 57.9% |
+| Dual Berettas \| Melondrama (Factory New) | gun_FN | 3 | 84.3 | 2.4% | 21.7% |
+| Five-SeveN \| Scrawl (Factory New) | gun_FN | 3 | 84.3 | 18.9% | 26.2% |
+| G3SG1 \| Chronos (Factory New) | gun_FN | 3 | 84.3 | 17.1% | 16.9% |
+| Galil AR \| Hunting Blind (Factory New) | gun_FN | 3 | 84.3 | 15.7% | 13.8% |
+| Galil AR \| Sky Mandala (Factory New) | gun_FN | 3 | 84.3 | 20.4% | 10.3% |
+| Glock-18 \| Brass (Factory New) | gun_FN | 3 | 84.3 | 15.6% | 28.2% |
+| Glock-18 \| Franklin (Factory New) | gun_FN | 3 | 84.3 | 21.1% | 77.8% |
+| Glock-18 \| Pink DDPAT (Factory New) | gun_FN | 3 | 84.3 | 17.1% | 9.3% |
+| M4A1-S \| Black Lotus (Factory New) | gun_FN | 3 | 84.3 | 8.2% | 2.4% |
+| M4A1-S \| Electrum (Factory New) | gun_FN | 3 | 84.3 | 4.2% | 7.0% |
+| M4A4 \| Choppa (Factory New) | gun_FN | 3 | 84.3 | 45.7% | 26.2% |
+| M4A4 \| Royal Paladin (Factory New) | gun_FN | 3 | 84.3 | 10.4% | 43.2% |
+| M4A4 \| Zubastick (Factory New) | gun_FN | 3 | 84.3 | 16.9% | 10.8% |
+| MAC-10 \| Allure (Factory New) | gun_FN | 3 | 84.3 | 19.8% | 42.4% |
+| MAC-10 \| Aloha (Factory New) | gun_FN | 3 | 84.3 | 12.6% | 25.7% |
+| MAC-10 \| Cat Fight (Factory New) | gun_FN | 3 | 84.3 | 11.5% | 6.7% |
+| MAC-10 \| Ensnared (Factory New) | gun_FN | 3 | 84.3 | 23.1% | 30.8% |
+| MAC-10 \| Monkeyflage (Factory New) | gun_FN | 3 | 84.3 | 17.5% | 28.9% |
+| MAG-7 \| MAGnitude (Factory New) | gun_FN | 3 | 84.3 | 16.7% | 12.4% |
+| MP5-SD \| Statics (Factory New) | gun_FN | 3 | 84.3 | 13.0% | 0.4% |
+| MP9 \| Broken Record (Factory New) | gun_FN | 3 | 84.3 | 18.5% | 14.5% |
+| MP9 \| Dry Season (Factory New) | gun_FN | 3 | 84.3 | 0.3% | 0.3% |
+| MP9 \| Featherweight (Factory New) | gun_FN | 3 | 84.3 | 20.6% | 32.4% |
+| Operation Phoenix Weapon Case | agent | 3 | 84.3 | 12.0% | 2.6% |
+| Osiris \| Elite Crew | agent | 3 | 84.3 | 6.3% | 3.1% |
+| P2000 \| Grip Tape (Factory New) | gun_FN | 3 | 84.3 | 33.6% | 16.9% |
+| P2000 \| Lifted Spirits (Factory New) | gun_FN | 3 | 84.3 | 4.1% | 19.9% |
+| P250 \| Cartel (Factory New) | gun_FN | 3 | 84.3 | 16.6% | 44.3% |
+| P250 \| Mehndi (Factory New) | gun_FN | 3 | 84.3 | 4.8% | 3.7% |
+| P250 \| See Ya Later (Factory New) | gun_FN | 3 | 84.3 | 10.5% | 4.3% |
 
-仅展示前50条；全部 324 条见CSV。
+仅展示前50条；全部 238 条见CSV。
