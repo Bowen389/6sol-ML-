@@ -1,8 +1,8 @@
 # 裸K每日候选观察
 
-- 运行日期（日本时间）：2026-12-22
-- 最新K线日期：2026-12-22（距今 0 天）
-- 有效饰品：1571；候选：375
+- 运行日期（日本时间）：2026-12-23
+- 最新K线日期：2026-12-23（距今 0 天）
+- 有效饰品：1571；候选：298
 - 状态：**数据日期在允许范围内；仅供观察，非买入建议**
 
 ## 策略口径
@@ -16,55 +16,55 @@
 
 | 饰品 | 品类 | 命中策略 | 7天模型分位分 | 7日涨跌 | 30日涨跌 |
 |---|---|---:|---:|---:|---:|
-| FAMAS \| Decommissioned (Factory New) | gun_FN | 3 | 94.5 | 9.8% | 18.0% |
-| FAMAS \| Night Borre (Factory New) | gun_FN | 3 | 94.5 | 12.0% | 38.7% |
-| FAMAS \| Waters of Nephthys (Factory New) | gun_FN | 3 | 94.5 | 46.3% | 70.8% |
-| FAMAS \| ZX Spectron (Factory New) | gun_FN | 3 | 94.5 | 20.9% | 35.1% |
-| Five-SeveN \| Dark Polymer (Factory New) | gun_FN | 3 | 94.5 | 21.8% | 34.8% |
-| Five-SeveN \| Fowl Play (Factory New) | gun_FN | 3 | 94.5 | 40.7% | 82.4% |
-| Five-SeveN \| Hybrid (Factory New) | gun_FN | 3 | 94.5 | 18.7% | 17.6% |
-| Five-SeveN \| Triumvirate (Factory New) | gun_FN | 3 | 94.5 | 17.5% | 33.1% |
-| Galil AR \| Sage Spray (Factory New) | gun_FN | 3 | 94.5 | 9.8% | 38.7% |
-| Glock-18 \| Water Elemental (Factory New) | gun_FN | 3 | 94.5 | 24.8% | 44.1% |
-| M4A1-S \| Cyrex (Factory New) | gun_FN | 3 | 94.5 | 37.0% | 63.4% |
-| M4A1-S \| Master Piece (Factory New) | gun_FN | 3 | 94.5 | 34.0% | 84.1% |
-| M4A4 \| Sheet Lightning (Factory New) | gun_FN | 3 | 94.5 | 40.0% | 52.2% |
-| MAC-10 \| Classic Crate (Factory New) | gun_FN | 3 | 94.5 | 8.4% | 2.9% |
-| MP5-SD \| Necro Jr. (Factory New) | gun_FN | 3 | 94.5 | 29.8% | 33.1% |
-| MP7 \| Special Delivery (Factory New) | gun_FN | 3 | 94.5 | 12.6% | 117.4% |
-| P250 \| Cartel (Factory New) | gun_FN | 3 | 94.5 | 23.0% | 47.1% |
-| P90 \| ScaraB Rush (Factory New) | gun_FN | 3 | 94.5 | 64.5% | 86.0% |
-| Tec-9 \| Remote Control (Factory New) | gun_FN | 3 | 94.5 | 27.2% | 72.5% |
-| UMP-45 \| Roadblock (Factory New) | gun_FN | 3 | 94.5 | 45.1% | 49.1% |
-| USP-S \| Whiteout (Factory New) | gun_FN | 3 | 94.5 | 29.0% | 100.1% |
-| Desert Eagle \| Naga (Factory New) | gun_FN | 3 | 89.8 | 16.2% | 28.3% |
-| Dual Berettas \| Cobra Strike (Factory New) | gun_FN | 3 | 88.2 | 5.8% | 61.0% |
-| 'Blueberries' Buckshot \| NSWC SEAL | agent | 3 | 78.1 | 16.9% | 23.9% |
-| 'The Doctor' Romanov \| Sabre | agent | 3 | 78.1 | 18.8% | 22.3% |
-| 'Two Times' McCoy \| TACP Cavalry | agent | 3 | 78.1 | 7.0% | 11.0% |
-| 'Two Times' McCoy \| USAF TACP | agent | 3 | 78.1 | 10.1% | 21.6% |
-| 3rd Commando Company \| KSK | agent | 3 | 78.1 | 12.2% | 20.0% |
-| AK-47 \| Fuel Injector (Factory New) | gun_FN | 3 | 78.1 | 26.8% | 64.2% |
-| AK-47 \| Legion of Anubis (Factory New) | gun_FN | 3 | 78.1 | 15.3% | 21.1% |
-| AK-47 \| The Outsiders (Factory New) | gun_FN | 3 | 78.1 | 20.7% | 20.0% |
-| AK-47 \| Vulcan (Factory New) | gun_FN | 3 | 78.1 | 15.0% | 21.9% |
-| AUG \| Chameleon (Factory New) | gun_FN | 3 | 78.1 | 14.4% | 6.7% |
-| AUG \| Luxe Trim (Factory New) | gun_FN | 3 | 78.1 | 10.4% | 0.9% |
-| AUG \| Radiation Hazard (Factory New) | gun_FN | 3 | 78.1 | 26.2% | 39.8% |
-| AUG \| Syd Mead (Factory New) | gun_FN | 3 | 78.1 | 15.2% | 14.2% |
-| AUG \| Trigger Discipline (Factory New) | gun_FN | 3 | 78.1 | 28.5% | 13.5% |
-| AWP \| Chrome Cannon (Factory New) | gun_FN | 3 | 78.1 | 21.1% | 11.9% |
-| AWP \| Duality (Factory New) | gun_FN | 3 | 78.1 | 15.3% | 17.2% |
-| AWP \| Pink DDPAT (Factory New) | gun_FN | 3 | 78.1 | 2.1% | 12.8% |
-| AWP \| Queen's Gambit (Factory New) | gun_FN | 3 | 78.1 | 30.6% | 34.4% |
-| Bio-Haz Specialist \| SWAT | agent | 3 | 78.1 | 7.0% | 12.3% |
-| Blackwolf \| Sabre | agent | 3 | 78.1 | 20.9% | 21.3% |
-| Bloody Darryl The Strapped \| The Professionals | agent | 3 | 78.1 | 17.6% | 17.4% |
-| CZ75-Auto \| Framework (Factory New) | gun_FN | 3 | 78.1 | 38.7% | 11.8% |
-| CZ75-Auto \| Tigris (Factory New) | gun_FN | 3 | 78.1 | 16.7% | 32.6% |
-| Chem-Haz Capitaine \| Gendarmerie Nationale | agent | 3 | 78.1 | 17.7% | 14.7% |
-| Chem-Haz Specialist \| SWAT | agent | 3 | 78.1 | 19.8% | 22.3% |
-| Cmdr. Mae 'Dead Cold' Jamison \| SWAT | agent | 3 | 78.1 | 18.0% | 29.8% |
-| Col. Mangos Dabisi \| Guerrilla Warfare | agent | 3 | 78.1 | 23.6% | 20.0% |
+| AK-47 \| Point Disarray (Factory New) | gun_FN | 3 | 93.5 | 25.3% | 51.2% |
+| Desert Eagle \| Naga (Factory New) | gun_FN | 3 | 93.5 | 21.5% | 43.4% |
+| FAMAS \| Faulty Wiring (Factory New) | gun_FN | 3 | 93.5 | 32.4% | 184.1% |
+| FAMAS \| Pulse (Factory New) | gun_FN | 3 | 93.5 | 48.1% | 51.4% |
+| FAMAS \| Waters of Nephthys (Factory New) | gun_FN | 3 | 93.5 | 65.7% | 105.8% |
+| FAMAS \| ZX Spectron (Factory New) | gun_FN | 3 | 93.5 | 25.8% | 43.7% |
+| Five-SeveN \| Buddy (Factory New) | gun_FN | 3 | 93.5 | 5.4% | 5.3% |
+| Five-SeveN \| Triumvirate (Factory New) | gun_FN | 3 | 93.5 | 19.5% | 56.5% |
+| Galil AR \| Firefight (Factory New) | gun_FN | 3 | 93.5 | 35.5% | 42.9% |
+| Glock-18 \| Franklin (Factory New) | gun_FN | 3 | 93.5 | 28.3% | 117.3% |
+| M4A1-S \| Boreal Forest (Factory New) | gun_FN | 3 | 93.5 | 6.2% | 59.8% |
+| M4A1-S \| Leaded Glass (Factory New) | gun_FN | 3 | 93.5 | 39.0% | 55.8% |
+| M4A1-S \| Moss Quartz (Factory New) | gun_FN | 3 | 93.5 | 24.2% | 62.3% |
+| M4A4 \| Eye of Horus (Factory New) | gun_FN | 3 | 93.5 | 40.1% | 101.7% |
+| MAC-10 \| Classic Crate (Factory New) | gun_FN | 3 | 93.5 | 10.6% | 18.5% |
+| MAC-10 \| Poplar Thicket (Factory New) | gun_FN | 3 | 93.5 | 46.7% | 48.1% |
+| MP5-SD \| Necro Jr. (Factory New) | gun_FN | 3 | 93.5 | 46.7% | 43.3% |
+| MP7 \| Asterion (Factory New) | gun_FN | 3 | 93.5 | 21.3% | 46.7% |
+| MP7 \| Impire (Factory New) | gun_FN | 3 | 93.5 | 26.8% | 63.9% |
+| P2000 \| Imperial Dragon (Factory New) | gun_FN | 3 | 93.5 | 38.2% | 66.2% |
+| P2000 \| Lifted Spirits (Factory New) | gun_FN | 3 | 93.5 | 24.0% | 50.5% |
+| P250 \| Cartel (Factory New) | gun_FN | 3 | 93.5 | 23.8% | 51.5% |
+| PP-Bizon \| Chemical Green (Factory New) | gun_FN | 3 | 93.5 | 5.1% | 35.6% |
+| R8 Revolver \| Junk Yard (Factory New) | gun_FN | 3 | 93.5 | -7.2% | 32.7% |
+| SG 553 \| Cyberforce (Factory New) | gun_FN | 3 | 93.5 | 40.5% | 37.8% |
+| Tec-9 \| Fuel Injector (Factory New) | gun_FN | 3 | 93.5 | 28.8% | 51.6% |
+| Tec-9 \| Ossified (Factory New) | gun_FN | 3 | 93.5 | 10.7% | 50.0% |
+| Tec-9 \| Toxic (Factory New) | gun_FN | 3 | 93.5 | 8.3% | 69.5% |
+| UMP-45 \| Wild Child (Factory New) | gun_FN | 3 | 93.5 | 31.0% | 57.2% |
+| USP-S \| Cortex (Factory New) | gun_FN | 3 | 93.5 | 23.4% | 30.4% |
+| USP-S \| Lead Conduit (Factory New) | gun_FN | 3 | 93.5 | 36.6% | 84.1% |
+| ★ Driver Gloves \| Convoy (Minimal Wear) | gloves_MW_FT | 3 | 93.5 | 16.6% | 19.6% |
+| Tec-9 \| Mummy's Rot (Factory New) | gun_FN | 3 | 88.0 | 14.0% | 44.4% |
+| PP-Bizon \| RMX (Factory New) | gun_FN | 3 | 87.2 | 13.8% | 29.1% |
+| 'Medium Rare' Crasswater \| Guerrilla Warfare | agent | 3 | 77.1 | 20.4% | 21.0% |
+| AK-47 \| Breakthrough (Factory New) | gun_FN | 3 | 77.1 | 50.4% | 39.7% |
+| AK-47 \| Elite Build (Factory New) | gun_FN | 3 | 77.1 | 14.4% | 13.5% |
+| AK-47 \| Head Shot (Factory New) | gun_FN | 3 | 77.1 | 13.7% | 29.4% |
+| AK-47 \| Legion of Anubis (Factory New) | gun_FN | 3 | 77.1 | 18.8% | 29.3% |
+| AK-47 \| Nightwish (Factory New) | gun_FN | 3 | 77.1 | 30.6% | 38.7% |
+| AK-47 \| The Outsiders (Factory New) | gun_FN | 3 | 77.1 | 19.9% | 23.2% |
+| AUG \| Death by Puppy (Factory New) | gun_FN | 3 | 77.1 | 9.5% | 16.7% |
+| AUG \| Hot Rod (Factory New) | gun_FN | 3 | 77.1 | 15.6% | 3.6% |
+| AUG \| Luxe Trim (Factory New) | gun_FN | 3 | 77.1 | 6.3% | 5.6% |
+| AUG \| Trigger Discipline (Factory New) | gun_FN | 3 | 77.1 | 32.6% | 18.9% |
+| AWP \| Black Nile (Factory New) | gun_FN | 3 | 77.1 | 26.3% | 21.3% |
+| AWP \| Electric Hive (Factory New) | gun_FN | 3 | 77.1 | 31.1% | 70.3% |
+| AWP \| Elite Build (Factory New) | gun_FN | 3 | 77.1 | 55.2% | 90.4% |
+| AWP \| Exoskeleton (Factory New) | gun_FN | 3 | 77.1 | 18.9% | 40.9% |
+| AWP \| Gungnir (Factory New) | gun_FN | 3 | 77.1 | 8.7% | 8.0% |
 
-仅展示前50条；全部 375 条见CSV。
+仅展示前50条；全部 298 条见CSV。
