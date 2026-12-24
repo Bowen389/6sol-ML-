@@ -1,8 +1,8 @@
 # 裸K每日候选观察
 
-- 运行日期（日本时间）：2026-12-23
-- 最新K线日期：2026-12-23（距今 0 天）
-- 有效饰品：1571；候选：298
+- 运行日期（日本时间）：2026-12-24
+- 最新K线日期：2026-12-24（距今 0 天）
+- 有效饰品：1571；候选：349
 - 状态：**数据日期在允许范围内；仅供观察，非买入建议**
 
 ## 策略口径
@@ -16,55 +16,55 @@
 
 | 饰品 | 品类 | 命中策略 | 7天模型分位分 | 7日涨跌 | 30日涨跌 |
 |---|---|---:|---:|---:|---:|
-| AK-47 \| Point Disarray (Factory New) | gun_FN | 3 | 93.5 | 25.3% | 51.2% |
-| Desert Eagle \| Naga (Factory New) | gun_FN | 3 | 93.5 | 21.5% | 43.4% |
-| FAMAS \| Faulty Wiring (Factory New) | gun_FN | 3 | 93.5 | 32.4% | 184.1% |
-| FAMAS \| Pulse (Factory New) | gun_FN | 3 | 93.5 | 48.1% | 51.4% |
-| FAMAS \| Waters of Nephthys (Factory New) | gun_FN | 3 | 93.5 | 65.7% | 105.8% |
-| FAMAS \| ZX Spectron (Factory New) | gun_FN | 3 | 93.5 | 25.8% | 43.7% |
-| Five-SeveN \| Buddy (Factory New) | gun_FN | 3 | 93.5 | 5.4% | 5.3% |
-| Five-SeveN \| Triumvirate (Factory New) | gun_FN | 3 | 93.5 | 19.5% | 56.5% |
-| Galil AR \| Firefight (Factory New) | gun_FN | 3 | 93.5 | 35.5% | 42.9% |
-| Glock-18 \| Franklin (Factory New) | gun_FN | 3 | 93.5 | 28.3% | 117.3% |
-| M4A1-S \| Boreal Forest (Factory New) | gun_FN | 3 | 93.5 | 6.2% | 59.8% |
-| M4A1-S \| Leaded Glass (Factory New) | gun_FN | 3 | 93.5 | 39.0% | 55.8% |
-| M4A1-S \| Moss Quartz (Factory New) | gun_FN | 3 | 93.5 | 24.2% | 62.3% |
-| M4A4 \| Eye of Horus (Factory New) | gun_FN | 3 | 93.5 | 40.1% | 101.7% |
-| MAC-10 \| Classic Crate (Factory New) | gun_FN | 3 | 93.5 | 10.6% | 18.5% |
-| MAC-10 \| Poplar Thicket (Factory New) | gun_FN | 3 | 93.5 | 46.7% | 48.1% |
-| MP5-SD \| Necro Jr. (Factory New) | gun_FN | 3 | 93.5 | 46.7% | 43.3% |
-| MP7 \| Asterion (Factory New) | gun_FN | 3 | 93.5 | 21.3% | 46.7% |
-| MP7 \| Impire (Factory New) | gun_FN | 3 | 93.5 | 26.8% | 63.9% |
-| P2000 \| Imperial Dragon (Factory New) | gun_FN | 3 | 93.5 | 38.2% | 66.2% |
-| P2000 \| Lifted Spirits (Factory New) | gun_FN | 3 | 93.5 | 24.0% | 50.5% |
-| P250 \| Cartel (Factory New) | gun_FN | 3 | 93.5 | 23.8% | 51.5% |
-| PP-Bizon \| Chemical Green (Factory New) | gun_FN | 3 | 93.5 | 5.1% | 35.6% |
-| R8 Revolver \| Junk Yard (Factory New) | gun_FN | 3 | 93.5 | -7.2% | 32.7% |
-| SG 553 \| Cyberforce (Factory New) | gun_FN | 3 | 93.5 | 40.5% | 37.8% |
-| Tec-9 \| Fuel Injector (Factory New) | gun_FN | 3 | 93.5 | 28.8% | 51.6% |
-| Tec-9 \| Ossified (Factory New) | gun_FN | 3 | 93.5 | 10.7% | 50.0% |
-| Tec-9 \| Toxic (Factory New) | gun_FN | 3 | 93.5 | 8.3% | 69.5% |
-| UMP-45 \| Wild Child (Factory New) | gun_FN | 3 | 93.5 | 31.0% | 57.2% |
-| USP-S \| Cortex (Factory New) | gun_FN | 3 | 93.5 | 23.4% | 30.4% |
-| USP-S \| Lead Conduit (Factory New) | gun_FN | 3 | 93.5 | 36.6% | 84.1% |
-| ★ Driver Gloves \| Convoy (Minimal Wear) | gloves_MW_FT | 3 | 93.5 | 16.6% | 19.6% |
-| Tec-9 \| Mummy's Rot (Factory New) | gun_FN | 3 | 88.0 | 14.0% | 44.4% |
-| PP-Bizon \| RMX (Factory New) | gun_FN | 3 | 87.2 | 13.8% | 29.1% |
-| 'Medium Rare' Crasswater \| Guerrilla Warfare | agent | 3 | 77.1 | 20.4% | 21.0% |
-| AK-47 \| Breakthrough (Factory New) | gun_FN | 3 | 77.1 | 50.4% | 39.7% |
-| AK-47 \| Elite Build (Factory New) | gun_FN | 3 | 77.1 | 14.4% | 13.5% |
-| AK-47 \| Head Shot (Factory New) | gun_FN | 3 | 77.1 | 13.7% | 29.4% |
-| AK-47 \| Legion of Anubis (Factory New) | gun_FN | 3 | 77.1 | 18.8% | 29.3% |
-| AK-47 \| Nightwish (Factory New) | gun_FN | 3 | 77.1 | 30.6% | 38.7% |
-| AK-47 \| The Outsiders (Factory New) | gun_FN | 3 | 77.1 | 19.9% | 23.2% |
-| AUG \| Death by Puppy (Factory New) | gun_FN | 3 | 77.1 | 9.5% | 16.7% |
-| AUG \| Hot Rod (Factory New) | gun_FN | 3 | 77.1 | 15.6% | 3.6% |
-| AUG \| Luxe Trim (Factory New) | gun_FN | 3 | 77.1 | 6.3% | 5.6% |
-| AUG \| Trigger Discipline (Factory New) | gun_FN | 3 | 77.1 | 32.6% | 18.9% |
-| AWP \| Black Nile (Factory New) | gun_FN | 3 | 77.1 | 26.3% | 21.3% |
-| AWP \| Electric Hive (Factory New) | gun_FN | 3 | 77.1 | 31.1% | 70.3% |
-| AWP \| Elite Build (Factory New) | gun_FN | 3 | 77.1 | 55.2% | 90.4% |
-| AWP \| Exoskeleton (Factory New) | gun_FN | 3 | 77.1 | 18.9% | 40.9% |
-| AWP \| Gungnir (Factory New) | gun_FN | 3 | 77.1 | 8.7% | 8.0% |
+| R8 Revolver \| Inlay (Factory New) | gun_FN | 1 | 100.0 | 4.3% | -7.1% |
+| MAC-10 \| Graven (Factory New) | gun_FN | 1 | 99.9 | 9.7% | -9.8% |
+| Tec-9 \| Raw Ceramic (Factory New) | gun_FN | 1 | 99.7 | 6.7% | 60.0% |
+| AK-47 \| Jaguar (Factory New) | gun_FN | 3 | 93.1 | 27.0% | 77.0% |
+| AK-47 \| Panthera onca (Factory New) | gun_FN | 3 | 93.1 | 26.5% | 82.8% |
+| AK-47 \| Searing Rage (Factory New) | gun_FN | 3 | 93.1 | 9.6% | 39.1% |
+| AWP \| Oni Taiji (Factory New) | gun_FN | 3 | 93.1 | 11.4% | 66.5% |
+| AWP \| Safari Mesh (Factory New) | gun_FN | 3 | 93.1 | 19.5% | 41.5% |
+| FAMAS \| Cyanospatter (Factory New) | gun_FN | 3 | 93.1 | 21.8% | 58.9% |
+| FAMAS \| Meltdown (Factory New) | gun_FN | 3 | 93.1 | 44.7% | 43.2% |
+| Five-SeveN \| Kami (Factory New) | gun_FN | 3 | 93.1 | 17.2% | 3.2% |
+| Five-SeveN \| Withered Vine (Factory New) | gun_FN | 3 | 93.1 | 12.9% | 44.6% |
+| Galil AR \| Sugar Rush (Factory New) | gun_FN | 3 | 93.1 | 32.1% | 85.1% |
+| Glock-18 \| Twilight Galaxy (Factory New) | gun_FN | 3 | 93.1 | 21.5% | 119.2% |
+| Glock-18 \| Wraiths (Factory New) | gun_FN | 3 | 93.1 | 20.6% | 2.4% |
+| M4A4 \| Full Throttle (Factory New) | gun_FN | 3 | 93.1 | 21.9% | 58.4% |
+| M4A4 \| Zubastick (Factory New) | gun_FN | 3 | 93.1 | 30.1% | 43.3% |
+| MAC-10 \| Lapis Gator (Factory New) | gun_FN | 3 | 93.1 | 42.0% | 49.8% |
+| P2000 \| Pulse (Factory New) | gun_FN | 3 | 93.1 | 3.8% | 7.2% |
+| P250 \| Boreal Forest (Factory New) | gun_FN | 3 | 93.1 | 16.1% | 36.7% |
+| P250 \| Contamination (Factory New) | gun_FN | 3 | 93.1 | 40.2% | 62.5% |
+| P90 \| Freight (Factory New) | gun_FN | 3 | 93.1 | 42.5% | 45.5% |
+| SG 553 \| Darkwing (Factory New) | gun_FN | 3 | 93.1 | 25.1% | 242.8% |
+| Sawed-Off \| Fusion (Factory New) | gun_FN | 3 | 93.1 | 73.0% | 93.2% |
+| Tec-9 \| Jambiya (Factory New) | gun_FN | 3 | 93.1 | 74.3% | 108.0% |
+| Tec-9 \| Rebel (Factory New) | gun_FN | 3 | 93.1 | 38.4% | 56.6% |
+| ★ Bloodhound Gloves \| Bronzed (Minimal Wear) | gloves_MW_FT | 3 | 93.1 | 37.0% | 39.8% |
+| ★ Bloodhound Gloves \| Charred (Minimal Wear) | gloves_MW_FT | 3 | 93.1 | 27.9% | 28.5% |
+| ★ Bloodhound Gloves \| Guerrilla (Minimal Wear) | gloves_MW_FT | 3 | 93.1 | 32.1% | 37.4% |
+| ★ Bloodhound Gloves \| Snakebite (Minimal Wear) | gloves_MW_FT | 3 | 93.1 | 40.5% | 56.2% |
+| ★ Driver Gloves \| Convoy (Field-Tested) | gloves_MW_FT | 3 | 93.1 | 25.6% | 48.1% |
+| ★ Driver Gloves \| Convoy (Minimal Wear) | gloves_MW_FT | 3 | 93.1 | 26.8% | 22.8% |
+| ★ Driver Gloves \| Crimson Weave (Field-Tested) | gloves_MW_FT | 3 | 93.1 | 23.1% | 54.5% |
+| ★ Driver Gloves \| Diamondback (Field-Tested) | gloves_MW_FT | 3 | 93.1 | 23.4% | 72.8% |
+| ★ Driver Gloves \| Diamondback (Minimal Wear) | gloves_MW_FT | 3 | 93.1 | 36.1% | 24.4% |
+| ★ Driver Gloves \| Lunar Weave (Minimal Wear) | gloves_MW_FT | 3 | 93.1 | 27.7% | 40.5% |
+| ★ Hand Wraps \| Badlands (Field-Tested) | gloves_MW_FT | 3 | 93.1 | 36.0% | 48.1% |
+| ★ Hand Wraps \| Slaughter (Minimal Wear) | gloves_MW_FT | 3 | 93.1 | 20.1% | 44.8% |
+| ★ Specialist Gloves \| Forest DDPAT (Field-Tested) | gloves_MW_FT | 3 | 93.1 | 31.9% | 87.5% |
+| ★ Specialist Gloves \| Foundation (Field-Tested) | gloves_MW_FT | 3 | 93.1 | 18.4% | 43.3% |
+| ★ Specialist Gloves \| Foundation (Minimal Wear) | gloves_MW_FT | 3 | 93.1 | 22.0% | 33.7% |
+| ★ Sport Gloves \| Arid (Minimal Wear) | gloves_MW_FT | 3 | 93.1 | 22.1% | 44.1% |
+| AK-47 \| Fuel Injector (Factory New) | gun_FN | 3 | 85.4 | 21.0% | 73.1% |
+| M4A4 \| Buzz Kill (Factory New) | gun_FN | 3 | 85.4 | 17.2% | 48.9% |
+| P2000 \| Space Race (Factory New) | gun_FN | 3 | 85.4 | 2.2% | 56.2% |
+| ★ Moto Gloves \| Eclipse (Minimal Wear) | gloves_MW_FT | 3 | 85.4 | 24.8% | 25.8% |
+| Five-SeveN \| Scumbria (Factory New) | gun_FN | 3 | 84.0 | 10.9% | 12.1% |
+| M4A4 \| Daybreak (Factory New) | gun_FN | 3 | 84.0 | 11.3% | 78.6% |
+| P250 \| Small Game (Factory New) | gun_FN | 3 | 84.0 | 0.5% | 50.6% |
+| Tec-9 \| Safety Net (Factory New) | gun_FN | 3 | 84.0 | 5.1% | 27.5% |
 
-仅展示前50条；全部 298 条见CSV。
+仅展示前50条；全部 349 条见CSV。
