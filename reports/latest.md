@@ -1,8 +1,8 @@
 # 裸K每日候选观察
 
-- 运行日期（日本时间）：2026-12-30
-- 最新K线日期：2026-12-30（距今 0 天）
-- 有效饰品：1570；候选：66
+- 运行日期（日本时间）：2026-12-31
+- 最新K线日期：2026-12-31（距今 0 天）
+- 有效饰品：1570；候选：84
 - 状态：**数据日期在允许范围内；仅供观察，非买入建议**
 
 ## 策略口径
@@ -16,55 +16,55 @@
 
 | 饰品 | 品类 | 命中策略 | 7天模型分位分 | 7日涨跌 | 30日涨跌 |
 |---|---|---:|---:|---:|---:|
-| FAMAS \| Commemoration (Factory New) | gun_FN | 3 | 83.4 | 16.4% | 58.1% |
-| G3SG1 \| Hunter (Factory New) | gun_FN | 3 | 83.4 | 30.9% | 44.2% |
-| P90 \| Sand Spray (Factory New) | gun_FN | 3 | 83.4 | 15.3% | 131.6% |
-| PP-Bizon \| Osiris (Factory New) | gun_FN | 3 | 83.4 | 24.8% | 36.7% |
-| SCAR-20 \| Fragments (Factory New) | gun_FN | 3 | 83.4 | 36.3% | 90.4% |
-| SCAR-20 \| Trail Blazer (Factory New) | gun_FN | 3 | 83.4 | 35.6% | 51.8% |
-| SG 553 \| Ol' Rusty (Factory New) | gun_FN | 3 | 83.4 | 24.7% | 107.6% |
-| Sawed-Off \| Analog Input (Factory New) | gun_FN | 3 | 83.4 | 40.1% | 64.6% |
-| UMP-45 \| Labyrinth (Factory New) | gun_FN | 3 | 83.4 | 36.0% | 42.0% |
-| UMP-45 \| Wild Child (Factory New) | gun_FN | 3 | 83.4 | 1.8% | 69.8% |
-| XM1014 \| Irezumi (Factory New) | gun_FN | 3 | 83.4 | 37.0% | 85.1% |
-| XM1014 \| Seasons (Factory New) | gun_FN | 3 | 83.4 | 42.7% | 45.9% |
-| FAMAS \| Roll Cage (Factory New) | gun_FN | 3 | 68.5 | 17.4% | 44.6% |
-| AK-47 \| Red Laminate (Factory New) | gun_FN | 3 | 60.9 | 33.4% | 33.4% |
-| AUG \| Daedalus (Factory New) | gun_FN | 3 | 60.9 | 11.1% | 3.9% |
-| AUG \| Sand Storm (Factory New) | gun_FN | 3 | 60.9 | 25.8% | 52.9% |
-| CZ75-Auto \| Tigris (Factory New) | gun_FN | 3 | 60.9 | 26.9% | 61.9% |
-| CZ75-Auto \| Tuxedo (Factory New) | gun_FN | 3 | 60.9 | 41.5% | 29.1% |
-| Desert Eagle \| Hypnotic (Factory New) | gun_FN | 3 | 60.9 | 11.1% | 53.0% |
-| Desert Eagle \| Kumicho Dragon (Factory New) | gun_FN | 3 | 60.9 | 23.7% | 77.5% |
-| Dual Berettas \| Balance (Factory New) | gun_FN | 3 | 60.9 | 14.6% | 32.9% |
-| FAMAS \| Prime Conspiracy (Factory New) | gun_FN | 3 | 60.9 | 12.8% | 38.5% |
-| Five-SeveN \| Dark Polymer (Factory New) | gun_FN | 3 | 60.9 | 16.2% | 62.5% |
-| Glock-18 \| Pink DDPAT (Factory New) | gun_FN | 3 | 60.9 | 19.2% | 25.1% |
-| M4A4 \| Radiation Hazard (Factory New) | gun_FN | 3 | 60.9 | 6.6% | 10.4% |
-| MAC-10 \| Cat Fight (Factory New) | gun_FN | 3 | 60.9 | 15.3% | 43.7% |
-| MAC-10 \| Heat (Factory New) | gun_FN | 3 | 60.9 | 0.8% | 21.1% |
-| MAC-10 \| Monkeyflage (Factory New) | gun_FN | 3 | 60.9 | 30.8% | 80.1% |
-| MP5-SD \| Liquidation (Factory New) | gun_FN | 3 | 60.9 | 28.0% | 80.9% |
-| MP5-SD \| Snow Splash (Factory New) | gun_FN | 3 | 60.9 | 35.2% | 62.7% |
-| MP7 \| Full Stop (Factory New) | gun_FN | 3 | 60.9 | 31.8% | 18.9% |
-| MP7 \| Orange Peel (Factory New) | gun_FN | 3 | 60.9 | 39.2% | 70.8% |
-| MP9 \| Dark Age (Factory New) | gun_FN | 3 | 60.9 | 6.2% | 8.6% |
-| P2000 \| Corticera (Factory New) | gun_FN | 3 | 60.9 | 41.1% | 89.0% |
-| PP-Bizon \| Carbon Fiber (Factory New) | gun_FN | 3 | 60.9 | 38.0% | 44.3% |
-| PP-Bizon \| Photic Zone (Factory New) | gun_FN | 3 | 60.9 | 14.1% | 45.1% |
-| R8 Revolver \| Grip (Factory New) | gun_FN | 3 | 60.9 | 49.2% | 95.5% |
-| SG 553 \| Aloha (Factory New) | gun_FN | 3 | 60.9 | 24.6% | 60.4% |
-| SG 553 \| Berry Gel Coat (Factory New) | gun_FN | 3 | 60.9 | 13.4% | 19.8% |
-| SG 553 \| Cyberforce (Factory New) | gun_FN | 3 | 60.9 | 16.9% | 67.9% |
-| Sawed-Off \| Origami (Factory New) | gun_FN | 3 | 60.9 | 17.7% | 24.5% |
-| Sawed-Off \| Yorick (Factory New) | gun_FN | 3 | 60.9 | 3.2% | 41.3% |
-| Tec-9 \| Blast From the Past (Factory New) | gun_FN | 3 | 60.9 | 21.2% | 64.9% |
-| Tec-9 \| Titanium Bit (Factory New) | gun_FN | 3 | 60.9 | 4.2% | 41.8% |
-| USP-S \| Silent Shot (Factory New) | gun_FN | 3 | 60.9 | 19.4% | 43.4% |
-| XM1014 \| Bone Machine (Factory New) | gun_FN | 3 | 60.9 | 23.7% | 84.8% |
-| XM1014 \| Copperflage (Factory New) | gun_FN | 3 | 60.9 | 23.0% | 69.7% |
-| Zeus x27 \| Tosai (Factory New) | gun_FN | 3 | 60.9 | 17.5% | 55.5% |
-| ★ Driver Gloves \| Overtake (Field-Tested) | gloves_MW_FT | 3 | 60.9 | 8.8% | 14.1% |
-| ★ Specialist Gloves \| Crimson Web (Field-Tested) | gloves_MW_FT | 3 | 60.9 | 4.0% | 21.9% |
+| G3SG1 \| Orange Kimono (Factory New) | gun_FN | 3 | 99.9 | 2.5% | 14.8% |
+| AK-47 \| Point Disarray (Factory New) | gun_FN | 3 | 83.2 | 12.7% | 73.5% |
+| AUG \| Momentum (Factory New) | gun_FN | 3 | 83.2 | 28.8% | 72.2% |
+| AWP \| Exoskeleton (Factory New) | gun_FN | 3 | 83.2 | 6.8% | 53.0% |
+| AWP \| The End (Factory New) | gun_FN | 3 | 83.2 | 4.9% | 87.4% |
+| Desert Eagle \| Hypnotic (Factory New) | gun_FN | 3 | 83.2 | 18.1% | 63.5% |
+| Dual Berettas \| Oil Change (Factory New) | gun_FN | 3 | 83.2 | 14.3% | 150.9% |
+| FAMAS \| Afterimage (Factory New) | gun_FN | 3 | 83.2 | 12.9% | 69.8% |
+| FAMAS \| Commemoration (Factory New) | gun_FN | 3 | 83.2 | 41.8% | 98.9% |
+| FAMAS \| Neural Net (Factory New) | gun_FN | 3 | 83.2 | 5.1% | 35.4% |
+| FAMAS \| Pulse (Factory New) | gun_FN | 3 | 83.2 | 22.9% | 94.5% |
+| FAMAS \| Valence (Factory New) | gun_FN | 3 | 83.2 | 42.5% | 82.4% |
+| Five-SeveN \| Angry Mob (Factory New) | gun_FN | 3 | 83.2 | 2.8% | 56.0% |
+| Glock-18 \| Catacombs (Factory New) | gun_FN | 3 | 83.2 | 6.1% | 14.9% |
+| Glock-18 \| Wasteland Rebel (Factory New) | gun_FN | 3 | 83.2 | 21.7% | 55.4% |
+| M4A1-S \| Guardian (Factory New) | gun_FN | 3 | 83.2 | 11.2% | 64.4% |
+| MP5-SD \| Liquidation (Factory New) | gun_FN | 3 | 83.2 | 20.0% | 83.2% |
+| MP7 \| Special Delivery (Factory New) | gun_FN | 3 | 83.2 | 3.5% | 171.8% |
+| P250 \| Cassette (Factory New) | gun_FN | 3 | 83.2 | 5.6% | 47.7% |
+| R8 Revolver \| Dark Chamber (Factory New) | gun_FN | 3 | 83.2 | 23.0% | 51.9% |
+| Sawed-Off \| Snake Camo (Factory New) | gun_FN | 3 | 83.2 | 69.8% | 106.6% |
+| Tec-9 \| Isaac (Factory New) | gun_FN | 3 | 83.2 | 7.8% | 39.4% |
+| USP-S \| Lead Conduit (Factory New) | gun_FN | 3 | 83.2 | -1.5% | 78.0% |
+| USP-S \| Pathfinder (Factory New) | gun_FN | 3 | 83.2 | 25.7% | 110.0% |
+| USP-S \| Stainless (Factory New) | gun_FN | 3 | 83.2 | 33.0% | 64.5% |
+| Zeus x27 \| Tosai (Factory New) | gun_FN | 3 | 83.2 | 23.8% | 65.0% |
+| P2000 \| Imperial (Factory New) | gun_FN | 3 | 68.8 | 11.7% | 26.8% |
+| AUG \| Amber Slipstream (Factory New) | gun_FN | 3 | 60.4 | 26.1% | 15.8% |
+| AUG \| Surveillance (Factory New) | gun_FN | 3 | 60.4 | 2.4% | 5.5% |
+| AWP \| BOOM (Factory New) | gun_FN | 3 | 60.4 | 8.6% | 9.6% |
+| Desert Eagle \| Sunset Storm 弐 (Factory New) | gun_FN | 3 | 60.4 | 1.9% | 43.8% |
+| Desert Eagle \| Tilted (Factory New) | gun_FN | 3 | 60.4 | 9.1% | 17.3% |
+| Dual Berettas \| Angel Eyes (Factory New) | gun_FN | 3 | 60.4 | 18.5% | 48.4% |
+| FAMAS \| Djinn (Factory New) | gun_FN | 3 | 60.4 | 30.1% | 109.2% |
+| FAMAS \| Roll Cage (Factory New) | gun_FN | 3 | 60.4 | 35.2% | 70.9% |
+| FAMAS \| Spitfire (Factory New) | gun_FN | 3 | 60.4 | 12.1% | 4.1% |
+| Five-SeveN \| Dark Polymer (Factory New) | gun_FN | 3 | 60.4 | 31.6% | 85.8% |
+| G3SG1 \| Orange Crash (Factory New) | gun_FN | 3 | 60.4 | 10.9% | 6.5% |
+| G3SG1 \| Stinger (Factory New) | gun_FN | 3 | 60.4 | 17.0% | 31.2% |
+| Galil AR \| Hunting Blind (Factory New) | gun_FN | 3 | 60.4 | 14.4% | 37.8% |
+| Glock-18 \| Red Tire (Factory New) | gun_FN | 3 | 60.4 | 12.6% | 85.1% |
+| M4A1-S \| Wash me plz (Factory New) | gun_FN | 3 | 60.4 | 16.9% | 34.3% |
+| M4A4 \| Desert Storm (Factory New) | gun_FN | 3 | 60.4 | 13.2% | 31.1% |
+| M4A4 \| Tornado (Factory New) | gun_FN | 3 | 60.4 | 13.7% | 0.2% |
+| MAC-10 \| Heat (Factory New) | gun_FN | 3 | 60.4 | 2.6% | 24.0% |
+| MAC-10 \| Light Box (Factory New) | gun_FN | 3 | 60.4 | 18.2% | 68.8% |
+| MAG-7 \| Monster Call (Factory New) | gun_FN | 3 | 60.4 | 12.4% | 53.0% |
+| MAG-7 \| Wildwood (Factory New) | gun_FN | 3 | 60.4 | 13.2% | 0.8% |
+| MP5-SD \| Phosphor (Factory New) | gun_FN | 3 | 60.4 | 11.3% | 23.1% |
+| MP7 \| Just Smile (Factory New) | gun_FN | 3 | 60.4 | 8.9% | 77.4% |
 
-仅展示前50条；全部 66 条见CSV。
+仅展示前50条；全部 84 条见CSV。
