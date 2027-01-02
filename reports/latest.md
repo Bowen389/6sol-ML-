@@ -1,8 +1,8 @@
 # 裸K每日候选观察
 
-- 运行日期（日本时间）：2027-01-01
-- 最新K线日期：2027-01-01（距今 0 天）
-- 有效饰品：1570；候选：55
+- 运行日期（日本时间）：2027-01-02
+- 最新K线日期：2027-01-02（距今 0 天）
+- 有效饰品：1570；候选：50
 - 状态：**数据日期在允许范围内；仅供观察，非买入建议**
 
 ## 策略口径
@@ -16,55 +16,53 @@
 
 | 饰品 | 品类 | 命中策略 | 7天模型分位分 | 7日涨跌 | 30日涨跌 |
 |---|---|---:|---:|---:|---:|
-| FAMAS \| Night Borre (Factory New) | gun_FN | 3 | 85.1 | 0.8% | 40.8% |
-| FAMAS \| Valence (Factory New) | gun_FN | 3 | 85.1 | 37.1% | 90.9% |
-| Glock-18 \| Block-18 (Factory New) | gun_FN | 3 | 85.1 | 16.2% | 46.0% |
-| P90 \| Vent Rush (Factory New) | gun_FN | 3 | 85.1 | 6.1% | 64.1% |
-| SG 553 \| Army Sheen (Factory New) | gun_FN | 3 | 85.1 | 11.1% | 5.3% |
-| SG 553 \| Dragon Tech (Factory New) | gun_FN | 3 | 85.1 | 10.7% | 69.2% |
-| Tec-9 \| Jambiya (Factory New) | gun_FN | 3 | 85.1 | 0.6% | 154.9% |
-| AUG \| Daedalus (Factory New) | gun_FN | 3 | 64.7 | 13.5% | 9.8% |
-| CZ75-Auto \| Circaetus (Factory New) | gun_FN | 3 | 64.7 | 24.3% | 47.4% |
-| Dual Berettas \| Angel Eyes (Factory New) | gun_FN | 3 | 64.7 | 0.8% | 49.2% |
-| G3SG1 \| Digital Mesh (Factory New) | gun_FN | 3 | 64.7 | 15.8% | 26.4% |
-| G3SG1 \| Hunter (Factory New) | gun_FN | 3 | 64.7 | 18.6% | 48.5% |
-| G3SG1 \| Keeping Tabs (Factory New) | gun_FN | 3 | 64.7 | 1.2% | 17.5% |
-| Galil AR \| Grey Smoke (Factory New) | gun_FN | 3 | 64.7 | 55.6% | 40.0% |
-| Glock-18 \| Ocean Topo (Factory New) | gun_FN | 3 | 64.7 | 16.4% | 46.3% |
-| M4A4 \| Desert Storm (Factory New) | gun_FN | 3 | 64.7 | 32.0% | 53.2% |
-| MAG-7 \| SWAG-7 (Factory New) | gun_FN | 3 | 64.7 | 19.4% | 20.4% |
-| MP5-SD \| Focus (Factory New) | gun_FN | 3 | 64.7 | 1.0% | 66.5% |
-| MP9 \| Dark Age (Factory New) | gun_FN | 3 | 64.7 | 4.8% | 11.2% |
-| P90 \| Blind Spot (Factory New) | gun_FN | 3 | 64.7 | 7.1% | 2.4% |
-| P90 \| Cocoa Rampage (Factory New) | gun_FN | 3 | 64.7 | 14.6% | 55.9% |
-| P90 \| Death Grip (Factory New) | gun_FN | 3 | 64.7 | 19.2% | 42.0% |
-| P90 \| Teardown (Factory New) | gun_FN | 3 | 64.7 | 8.3% | 5.3% |
-| PP-Bizon \| Antique (Factory New) | gun_FN | 3 | 64.7 | 17.0% | 31.4% |
-| PP-Bizon \| Blue Streak (Factory New) | gun_FN | 3 | 64.7 | 19.7% | 28.3% |
-| PP-Bizon \| Photic Zone (Factory New) | gun_FN | 3 | 64.7 | 9.1% | 52.9% |
-| R8 Revolver \| Llama Cannon (Factory New) | gun_FN | 3 | 64.7 | 28.1% | 34.1% |
-| SSG 08 \| Acid Fade (Factory New) | gun_FN | 3 | 64.7 | 2.9% | 16.5% |
-| Sawed-Off \| Bamboo Shadow (Factory New) | gun_FN | 3 | 64.7 | 6.5% | 23.8% |
-| XM1014 \| Copperflage (Factory New) | gun_FN | 3 | 64.7 | 7.0% | 76.1% |
-| XM1014 \| Ziggy (Factory New) | gun_FN | 3 | 64.7 | 15.0% | 66.9% |
-| ★ Driver Gloves \| Brocade Crane (Minimal Wear) | gloves_MW_FT | 3 | 64.7 | 1.0% | 20.5% |
-| ★ Driver Gloves \| Plum Quill (Field-Tested) | gloves_MW_FT | 3 | 64.7 | 5.4% | 18.3% |
-| ★ Hydra Gloves \| Emerald (Field-Tested) | gloves_MW_FT | 3 | 64.7 | 6.3% | 10.2% |
-| ★ Hydra Gloves \| Rattler (Minimal Wear) | gloves_MW_FT | 3 | 64.7 | 2.8% | 22.3% |
-| SG 553 \| Lush Ruins (Factory New) | gun_FN | 3 | 62.5 | 35.4% | 127.5% |
-| Charm \| Lil' SAS | agent | 3 | 57.5 | 17.9% | 34.9% |
-| Glock-18 \| Trace Lock (Factory New) | gun_FN | 3 | 47.9 | 1.8% | 45.5% |
-| MP9 \| Bee-Tron (Factory New) | gun_FN | 3 | 47.9 | 10.4% | 32.5% |
-| AUG \| Anodized Navy (Factory New) | gun_FN | 3 | 23.0 | 20.7% | 13.0% |
-| CZ75-Auto \| Nitro (Factory New) | gun_FN | 3 | 23.0 | 17.4% | 13.1% |
-| G3SG1 \| Black Sand (Factory New) | gun_FN | 3 | 23.0 | 6.2% | 18.1% |
-| Glock-18 \| Off World (Factory New) | gun_FN | 3 | 23.0 | 5.0% | 13.7% |
-| MAC-10 \| Ultraviolet (Factory New) | gun_FN | 3 | 23.0 | 20.8% | 4.6% |
-| MAG-7 \| Petroglyph (Factory New) | gun_FN | 3 | 23.0 | 3.3% | 28.4% |
-| MP5-SD \| Condition Zero (Factory New) | gun_FN | 3 | 23.0 | 3.7% | 15.6% |
-| MP9 \| Sand Dashed (Factory New) | gun_FN | 3 | 23.0 | 0.0% | 5.5% |
-| P90 \| Cold Blooded (Factory New) | gun_FN | 3 | 23.0 | -1.0% | 20.7% |
-| R8 Revolver \| Reboot (Factory New) | gun_FN | 3 | 23.0 | -4.4% | 32.2% |
-| ★ Broken Fang Gloves \| Needle Point (Field-Tested) | gloves_MW_FT | 3 | 23.0 | 6.8% | 12.8% |
-
-仅展示前50条；全部 55 条见CSV。
+| Charm \| Lil' SAS | agent | 3 | 87.0 | 29.3% | 50.6% |
+| MP9 \| Dart (Factory New) | gun_FN | 3 | 87.0 | 13.7% | 104.1% |
+| SSG 08 \| Dezastre (Factory New) | gun_FN | 3 | 87.0 | 24.5% | 99.3% |
+| SCAR-20 \| Outbreak (Factory New) | gun_FN | 3 | 71.2 | 2.2% | 30.4% |
+| AK-47 \| First Class (Factory New) | gun_FN | 3 | 65.8 | 7.8% | 32.4% |
+| CZ75-Auto \| Chalice (Factory New) | gun_FN | 3 | 65.8 | 10.5% | 8.5% |
+| CZ75-Auto \| Imprint (Factory New) | gun_FN | 3 | 65.8 | 9.8% | 22.8% |
+| Desert Eagle \| Pilot (Factory New) | gun_FN | 3 | 65.8 | 6.2% | 18.7% |
+| Dual Berettas \| Retribution (Factory New) | gun_FN | 3 | 65.8 | 21.5% | 26.9% |
+| Five-SeveN \| Scrawl (Factory New) | gun_FN | 3 | 65.8 | 13.4% | 77.2% |
+| Glock-18 \| Ocean Topo (Factory New) | gun_FN | 3 | 65.8 | 26.7% | 55.7% |
+| Glock-18 \| Pink DDPAT (Factory New) | gun_FN | 3 | 65.8 | 10.6% | 26.7% |
+| M4A4 \| Faded Zebra (Factory New) | gun_FN | 3 | 65.8 | 7.1% | 4.0% |
+| MAC-10 \| Tatter (Factory New) | gun_FN | 3 | 65.8 | 2.4% | 14.0% |
+| MAG-7 \| Storm (Factory New) | gun_FN | 3 | 65.8 | 0.1% | 14.3% |
+| MP5-SD \| Kitbash (Factory New) | gun_FN | 3 | 65.8 | 27.5% | 127.9% |
+| MP5-SD \| Nitro (Factory New) | gun_FN | 3 | 65.8 | 3.8% | 31.6% |
+| MP7 \| Full Stop (Factory New) | gun_FN | 3 | 65.8 | 41.8% | 28.9% |
+| MP9 \| Dark Age (Factory New) | gun_FN | 3 | 65.8 | 8.3% | 15.2% |
+| P90 \| Teardown (Factory New) | gun_FN | 3 | 65.8 | 6.6% | 20.3% |
+| PP-Bizon \| Blue Streak (Factory New) | gun_FN | 3 | 65.8 | 28.8% | 49.5% |
+| PP-Bizon \| Photic Zone (Factory New) | gun_FN | 3 | 65.8 | 13.0% | 57.6% |
+| R8 Revolver \| Llama Cannon (Factory New) | gun_FN | 3 | 65.8 | 26.5% | 36.0% |
+| SG 553 \| Danger Close (Factory New) | gun_FN | 3 | 65.8 | 6.5% | 91.7% |
+| SG 553 \| Ultraviolet (Factory New) | gun_FN | 3 | 65.8 | 18.3% | 26.5% |
+| Sawed-Off \| Bamboo Shadow (Factory New) | gun_FN | 3 | 65.8 | 6.6% | 26.3% |
+| Sawed-Off \| Jungle Thicket (Factory New) | gun_FN | 3 | 65.8 | 5.8% | 29.2% |
+| Sawed-Off \| Spirit Board (Factory New) | gun_FN | 3 | 65.8 | 4.0% | 79.2% |
+| XM1014 \| Mockingbird (Factory New) | gun_FN | 3 | 65.8 | 17.8% | 55.0% |
+| ★ Hydra Gloves \| Emerald (Field-Tested) | gloves_MW_FT | 3 | 65.8 | 5.5% | 14.7% |
+| ★ Hydra Gloves \| Rattler (Field-Tested) | gloves_MW_FT | 3 | 65.8 | 4.3% | 7.0% |
+| ★ Moto Gloves \| Transport (Field-Tested) | gloves_MW_FT | 3 | 65.8 | 3.4% | 10.0% |
+| ★ Specialist Gloves \| Buckshot (Field-Tested) | gloves_MW_FT | 3 | 65.8 | 9.9% | 18.1% |
+| ★ Specialist Gloves \| Sunburst (Minimal Wear) | gloves_MW_FT | 3 | 65.8 | 2.3% | 26.9% |
+| MAC-10 \| Cat Fight (Factory New) | gun_FN | 3 | 59.6 | 7.9% | 48.0% |
+| Desert Eagle \| Tilted (Factory New) | gun_FN | 3 | 23.5 | 7.8% | 20.2% |
+| Galil AR \| Tornado (Factory New) | gun_FN | 3 | 23.5 | 19.0% | 40.2% |
+| Glock-18 \| Blue Fissure (Factory New) | gun_FN | 3 | 23.5 | -0.4% | 10.5% |
+| MP7 \| Olive Plaid (Factory New) | gun_FN | 3 | 23.5 | -0.1% | 2.8% |
+| P90 \| Ash Wood (Factory New) | gun_FN | 3 | 23.5 | -4.6% | 10.7% |
+| SSG 08 \| Acid Fade (Factory New) | gun_FN | 3 | 23.5 | 7.6% | 29.9% |
+| SSG 08 \| Calligrafaux (Factory New) | gun_FN | 3 | 23.5 | 0.9% | 28.2% |
+| SSG 08 \| Jungle Dashed (Factory New) | gun_FN | 3 | 23.5 | 8.9% | 34.2% |
+| UMP-45 \| Day Lily (Factory New) | gun_FN | 3 | 23.5 | 15.4% | 17.4% |
+| ★ Driver Gloves \| Brocade Crane (Minimal Wear) | gloves_MW_FT | 3 | 23.5 | 7.3% | 27.9% |
+| ★ Driver Gloves \| King Snake (Field-Tested) | gloves_MW_FT | 3 | 23.5 | 3.3% | 20.7% |
+| ★ Driver Gloves \| Plum Quill (Field-Tested) | gloves_MW_FT | 3 | 23.5 | 8.5% | 24.9% |
+| ★ Moto Gloves \| Smoke Out (Field-Tested) | gloves_MW_FT | 3 | 23.5 | 6.6% | 31.6% |
+| ★ Specialist Gloves \| Chocolate Chesterfield (Minimal Wear) | gloves_MW_FT | 3 | 23.5 | -0.4% | 16.6% |
+| ★ Sport Gloves \| Red Racer (Field-Tested) | gloves_MW_FT | 3 | 23.5 | 0.0% | 23.2% |
